@@ -1,0 +1,10 @@
+# C++ build artifacts
+*.o
+*.obj
+*.out
+a.out
+*.exe
+build/
+CMakeFiles/
+CMakeCache.txt
+cmake-build-*/
